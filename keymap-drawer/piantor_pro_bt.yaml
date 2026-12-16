@@ -29,7 +29,7 @@ layers:
     - {t: BT, h: '2'}
     - BT CLR
   - [F20, F21, F22, F23, F24, F9]
-  - ['&rect_left_move', '', '', '&rect_right_move', '', '&rect_fill']
+  - ['&rect_left_move', '', '', '&rect_right_move', '&studio_unlock', '&rect_fill']
   - - '&vim_D_start'
     - '&vim_dw'
     - RET
