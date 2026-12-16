@@ -6,13 +6,13 @@ layers:
   - [LSFT, A, S, D, F, G]
   - [H, J, K, L, '&se_oe', '&se_ae']
   - [LGUI, Z, X, C, V, B]
-  - [N, M, ',', ., '-', '''']
+  - [N, M, ',', ., /, RCTRL]
   - - LCTRL
-    - RET
+    - LALT
     - {t: SPACE, h: SYM}
     - {t: BSPC, h: NAV}
-    - {t: ESC, h: VIM}
-    - {t: LALT, h: NUM}
+    - {t: ESC, h: Meh+LGUI}
+    - {t: RET, h: NUM}
   NAV:
   - [F10, F11, F12, F13, F14, F7]
   - - '&rect_left_screen'
@@ -21,14 +21,14 @@ layers:
     - '&rect_right_screen'
     - {t: BT, h: '0'}
     - {t: BT, h: '1'}
-  - [LSFT, F16, F17, F18, F19, F8]
+  - [F15, F16, F17, F18, F19, F8]
   - - LEFT
     - DOWN
     - UP
     - RIGHT
     - {t: BT, h: '2'}
     - BT CLR
-  - [LGUI, F21, F22, F23, F24, F9]
+  - [F20, F21, F22, F23, F24, F9]
   - ['&rect_left_move', '', '', '&rect_right_move', '', '&rect_fill']
   - - '&vim_D_start'
     - '&vim_dw'
@@ -38,14 +38,14 @@ layers:
     - {t: ▽, type: trans}
   SYM:
   - ['`', '!', '@', '#', $, '''']
-  - ['"', '&', '*', (, '?', DEL]
+  - [^, '&', '*', (, '?', DEL]
   - - {t: ▽, type: trans}
     - ':'
     - '['
     - (
     - '{'
     - <
-  - ['>', '}', ), ']', ;, ^]
+  - ['>', '}', ), ']', ;, '"']
   - ['|', +, +, '-', '=', \]
   - [/, '&', '*', _, '-', '~']
   - - {t: ▽, type: trans}
@@ -55,35 +55,7 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
   NUM:
-  - [+, '&c_1', '&c_2', '&c_3', '&c_4', '&c_5']
-  - - '&c_6'
-    - '&c_7'
-    - '&c_8'
-    - '&c_9'
-    - '&c_0'
-    - {t: ▽, type: trans}
-  - ['*', '1', '2', '3', '4', '5']
-  - - '6'
-    - '7'
-    - '8'
-    - '9'
-    - '0'
-    - {t: ▽, type: trans}
-  - [LGUI, '', '', '', '', '']
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-  - - ','
-    - .
-    - '0'
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {type: held}
-  VIM:
-  - ['', '&vim_w', '', '', '', '']
+  - [+, '-', '', '', '', '']
   - - {t: ▽, type: trans}
     - BRI DN
     - BRI UP
@@ -91,13 +63,13 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
   - ['*', '1', '2', '3', '4', '5']
-  - - '6'
-    - '7'
-    - '8'
-    - '9'
-    - '0'
+  - - PREV
+    - VOL DN
+    - VOL UP
+    - NEXT
+    - PP
     - {t: ▽, type: trans}
-  - [LGUI, '', '', '', '', '&vim_b']
+  - [LGUI, '6', '7', '8', '9', '0']
   - - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
@@ -108,5 +80,5 @@ layers:
     - .
     - '0'
     - {t: ▽, type: trans}
-    - {type: held}
     - {t: ▽, type: trans}
+    - {type: held}
