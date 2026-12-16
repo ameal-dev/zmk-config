@@ -129,8 +129,8 @@
         nav_layer {
             display-name = "NAV";
             bindings = <
-&kp F10    &kp F11  &kp F12  &kp F13      &kp F14       &kp F7           &rect_left_screen  &kp LC(PG_UP)  &kp LC(PG_DN)  &rect_right_screen  &none       &none
-&kp LSFT    &kp F16  &kp F17  &kp F18      &kp F19       &kp F8           &kp LEFT           &kp DOWN       &kp UP         &kp RIGHT           &none       &none
+&kp F10    &kp F11  &kp F12  &kp F13      &kp F14       &kp F7           &rect_left_screen  &kp LC(PG_UP)  &kp LC(PG_DN)  &rect_right_screen  &bt BT_SEL 0 &bt BT_SEL 1
+&kp LSFT    &kp F16  &kp F17  &kp F18      &kp F19       &kp F8           &kp LEFT           &kp DOWN       &kp UP         &kp RIGHT           &bt BT_SEL 2 &bt BT_CLR
  &kp LGUI    &kp F21  &kp F22  &kp F23      &kp F24       &kp F9           &rect_left_move    &none          &none          &rect_right_move    &none       &rect_fill
                              &vim_D_start &vim_dw       &kp RET          &trans             &trans         &trans
             >;
